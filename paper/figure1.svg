@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" font-family="Helvetica, Arial, sans-serif" font-size="11">
+<rect width="640" height="250" fill="#ffffff"/>
+<line x1="52" x2="628" y1="204.0" y2="204.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="208.0" text-anchor="end" fill="#52514e">0</text>
+<line x1="52" x2="628" y1="141.3" y2="141.3" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="145.3" text-anchor="end" fill="#52514e">10</text>
+<line x1="52" x2="628" y1="78.7" y2="78.7" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="82.7" text-anchor="end" fill="#52514e">20</text>
+<line x1="52" x2="628" y1="16.0" y2="16.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="44" y="20.0" text-anchor="end" fill="#52514e">30</text>
+<path d="M54.0,204.0 V175.7 Q54.0,172.7 57.0,172.7 H91.3 Q94.3,172.7 94.3,175.7 V204.0 Z" fill="#2a78d6"><title>31 Aug: 5</title></path>
+<text x="74.2" y="220.0" text-anchor="middle" fill="#52514e" font-size="10">31 Aug</text>
+<path d="M98.3,204.0 V194.5 Q98.3,191.5 101.3,191.5 H135.6 Q138.6,191.5 138.6,194.5 V204.0 Z" fill="#2a78d6"><title>07 Sep: 2</title></path>
+<text x="118.5" y="220.0" text-anchor="middle" fill="#52514e" font-size="10">7 Sep</text>
+<path d="M142.6,204.0 V150.6 Q142.6,147.6 145.6,147.6 H179.9 Q182.9,147.6 182.9,150.6 V204.0 Z" fill="#2a78d6"><title>14 Sep: 9</title></path>
+<text x="162.8" y="220.0" text-anchor="middle" fill="#52514e" font-size="10">14 Sep</text>
+<path d="M186.9,204.0 V131.8 Q186.9,128.8 189.9,128.8 H224.2 Q227.2,128.8 227.2,131.8 V204.0 Z" fill="#2a78d6"><title>21 Sep: 12</title></path>
+<text x="207.1" y="220.0" text-anchor="middle" fill="#52514e" font-size="10">21 Sep</text>
+<path d="M231.2,204.0 V31.5 Q231.2,28.5 234.2,28.5 H268.5 Q271.5,28.5 271.5,31.5 V204.0 Z" fill="#2a78d6"><title>28 Sep: 28</title></path>
+<text x="251.4" y="23.5" text-anchor="middle" font-weight="bold" fill="#0b0b0b">28</text>
+<text x="251.4" y="220.0" text-anchor="middle" fill="#52514e" font-size="10">28 Sep</text>
+<path d="M275.5,204.0 V131.8 Q275.5,128.8 278.5,128.8 H312.8 Q315.8,128.8 315.8,131.8 V204.0 Z" fill="#2a78d6"><title>05 Oct: 12</title></path>
+<text x="295.7" y="220.0" text-anchor="middle" fill="#52514e" font-size="10">5 Oct</text>
+<path d="M319.8,204.0 V163.1 Q319.8,160.1 322.8,160.1 H357.2 Q360.2,160.1 360.2,163.1 V204.0 Z" fill="#2a78d6"><title>12 Oct: 7</title></path>
+<text x="340.0" y="220.0" text-anchor="middle" fill="#52514e" font-size="10">12 Oct</text>
+<path d="M364.2,204.0 V163.1 Q364.2,160.1 367.2,160.1 H401.5 Q404.5,160.1 404.5,163.1 V204.0 Z" fill="#2a78d6"><title>19 Oct: 7</title></path>
+<text x="384.3" y="220.0" text-anchor="middle" fill="#52514e" font-size="10">19 Oct</text>
+<path d="M408.5,204.0 V125.5 Q408.5,122.5 411.5,122.5 H445.8 Q448.8,122.5 448.8,125.5 V204.0 Z" fill="#2a78d6"><title>26 Oct: 13</title></path>
+<text x="428.6" y="117.5" text-anchor="middle" font-weight="bold" fill="#0b0b0b">13</text>
+<text x="428.6" y="220.0" text-anchor="middle" fill="#52514e" font-size="10">26 Oct</text>
+<path d="M452.8,204.0 V156.9 Q452.8,153.9 455.8,153.9 H490.1 Q493.1,153.9 493.1,156.9 V204.0 Z" fill="#2a78d6"><title>02 Nov: 8</title></path>
+<text x="472.9" y="220.0" text-anchor="middle" fill="#52514e" font-size="10">2 Nov</text>
+<path d="M497.1,204.0 V175.7 Q497.1,172.7 500.1,172.7 H534.4 Q537.4,172.7 537.4,175.7 V204.0 Z" fill="#2a78d6"><title>09 Nov: 5</title></path>
+<text x="517.2" y="220.0" text-anchor="middle" fill="#52514e" font-size="10">9 Nov</text>
+<path d="M541.4,204.0 V163.1 Q541.4,160.1 544.4,160.1 H578.7 Q581.7,160.1 581.7,163.1 V204.0 Z" fill="#2a78d6"><title>16 Nov: 7</title></path>
+<text x="561.5" y="220.0" text-anchor="middle" fill="#52514e" font-size="10">16 Nov</text>
+<path d="M585.7,204.0 V163.1 Q585.7,160.1 588.7,160.1 H623.0 Q626.0,160.1 626.0,163.1 V204.0 Z" fill="#2a78d6"><title>23 Nov: 7</title></path>
+<text x="605.8" y="220.0" text-anchor="middle" fill="#52514e" font-size="10">23 Nov</text>
+<line x1="52" x2="628" y1="204.0" y2="204.0" stroke="#52514e" stroke-width="1"/>
+<text x="340.0" y="244" text-anchor="middle" fill="#52514e">Week starting (2026)</text>
+<text transform="translate(14,110.0) rotate(-90)" text-anchor="middle" fill="#52514e">New repositories</text>
+</svg>

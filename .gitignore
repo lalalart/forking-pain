@@ -1,0 +1,7 @@
+# raw data (usernames, READMEs and issue texts of other people's repositories): never committed
+data/raw
+# local configuration with the original repository's name
+config.local.json
+__pycache__/
+.DS_Store
+paper/*.html

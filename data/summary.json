@@ -1,0 +1,38 @@
+{
+ "collected_at": {
+  "first_query": "2026-11-29T10:35:36+00:00",
+  "last_query": "2026-11-29T10:36:30+00:00"
+ },
+ "repositories": {
+  "total": 249,
+  "core": 123,
+  "context_only": 126,
+  "unavailable_at_collection": {
+   "core": 1
+  }
+ },
+ "forks": {
+  "timestamped": 371,
+  "of_repositories": 8,
+  "rule": "repositories with 5 or more forks"
+ },
+ "wayback_snapshots_http_200": 153,
+ "original_gating": {
+  "last_open_snapshot": "20261001030942",
+  "first_redirect_to_login": "20261002140043"
+ },
+ "sign_in_wall": {
+  "checked_at": "2026-12-01T10:54:06+00:00",
+  "by_layer": {
+   "core": {
+    "gated": 5,
+    "missing": 1,
+    "ok": 117
+   },
+   "context": {
+    "missing": 1,
+    "ok": 125
+   }
+  }
+ }
+}

@@ -1,0 +1,107 @@
+[
+ {
+  "layer": "core",
+  "query": "\"torture chamber\" created:>=2026-09-01",
+  "total_count": 16,
+  "returned": 16,
+  "at": "2026-11-29T10:35:36+00:00"
+ },
+ {
+  "layer": "core",
+  "query": "torture-chamber created:>=2026-09-01",
+  "total_count": 16,
+  "returned": 16,
+  "at": "2026-11-29T10:35:40+00:00"
+ },
+ {
+  "layer": "core",
+  "query": "\"ai torture\" created:>=2026-09-01",
+  "total_count": 11,
+  "returned": 11,
+  "at": "2026-11-29T10:35:43+00:00"
+ },
+ {
+  "layer": "core",
+  "query": "\"llm torture\" created:>=2026-09-01",
+  "total_count": 1,
+  "returned": 1,
+  "at": "2026-11-29T10:35:46+00:00"
+ },
+ {
+  "layer": "core",
+  "query": "\"pain axis\" created:>=2026-09-01",
+  "total_count": 18,
+  "returned": 18,
+  "at": "2026-11-29T10:35:49+00:00"
+ },
+ {
+  "layer": "core",
+  "query": "pain-axis created:>=2026-09-01",
+  "total_count": 19,
+  "returned": 19,
+  "at": "2026-11-29T10:35:52+00:00"
+ },
+ {
+  "layer": "core",
+  "query": "painaxis created:>=2026-09-01",
+  "total_count": 1,
+  "returned": 1,
+  "at": "2026-11-29T10:35:55+00:00"
+ },
+ {
+  "layer": "core",
+  "query": "2609.16247 created:>=2026-09-01",
+  "total_count": 6,
+  "returned": 6,
+  "at": "2026-11-29T10:35:58+00:00"
+ },
+ {
+  "layer": "core",
+  "query": "\"torture chamber\" in:readme created:>=2026-09-01",
+  "total_count": 49,
+  "returned": 49,
+  "at": "2026-11-29T10:36:03+00:00"
+ },
+ {
+  "layer": "core",
+  "query": "\"pain axis\" in:readme created:>=2026-09-01",
+  "total_count": 72,
+  "returned": 72,
+  "at": "2026-11-29T10:36:09+00:00"
+ },
+ {
+  "layer": "core",
+  "query": "2609.16247 in:readme created:>=2026-09-01",
+  "total_count": 37,
+  "returned": 37,
+  "at": "2026-11-29T10:36:13+00:00"
+ },
+ {
+  "layer": "core",
+  "query": "<original owner> in:readme created:>=2026-09-01",
+  "total_count": 10,
+  "returned": 10,
+  "at": "2026-11-29T10:36:16+00:00"
+ },
+ {
+  "layer": "context",
+  "query": "\"model welfare\" created:>=2026-09-01",
+  "total_count": 5,
+  "returned": 5,
+  "at": "2026-11-29T10:36:19+00:00"
+ },
+ {
+  "layer": "context",
+  "query": "\"ai welfare\" created:>=2026-09-01",
+  "total_count": 32,
+  "returned": 32,
+  "at": "2026-11-29T10:36:23+00:00"
+ },
+ {
+  "layer": "context",
+  "query": "\"model welfare\" in:readme created:>=2026-09-01",
+  "total_count": 154,
+  "returned": 100,
+  "at": "2026-11-29T10:36:30+00:00"
+ }
+]
